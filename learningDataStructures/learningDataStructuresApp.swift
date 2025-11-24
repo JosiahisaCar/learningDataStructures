@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct learningDataStructuresApp: App {
@@ -13,5 +14,6 @@ struct learningDataStructuresApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Transaction.self)
     }
 }
